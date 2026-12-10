@@ -39,16 +39,16 @@ The `power-bi` folder includes [CROM_Demo_template.pbit](power-bi/CROM_Demo_temp
 
 **Example investigation.** On **Inspection Outcomes**, choose routine Canvass inspections and compare two completed months. Check the number of graded visits behind each rate. On **Recurring Issues**, select the same period and inspection type to see which codes appeared most often. Use **Establishment History** to read the comments on a specific visit. A frequent code gives you a finding to investigate further. Its frequency alone cannot explain a change in failure share.
 
-## Set up a local project
+## Set up CROM locally
 
-Install Git and Python 3.11. Open a terminal in the folder where you want to keep the project. On the GitHub repository page, choose **Code > HTTPS** and copy the URL. Replace `REPOSITORY_URL` below with that URL.
+You’ll need Git and Python 3.11. Open a terminal in the folder where you want to keep CROM, then run:
 
 ```sh
-git clone REPOSITORY_URL crom
+git clone https://github.com/antamkha-nguyen/CROM-Project.git crom
 cd crom
 ```
 
-Git creates the `crom/` project folder. Run the remaining commands from that folder. The following commands create the `.venv/` folder, activate the Python environment and install the dependencies.
+From the `crom` folder, use the commands for your operating system to create and activate a virtual environment, then install CROM’s Python packages.
 
 **macOS or Linux**
 
