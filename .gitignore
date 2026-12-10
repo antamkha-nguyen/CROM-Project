@@ -1,0 +1,30 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.key
+connections.toml
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated pipeline files and internal notes
+/data/
+/output/
+/internal/
+
+# Power BI local cache
+.pbi/
+# Local Power BI reports can contain imported rows
+*.pbix
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+~$*
